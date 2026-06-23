@@ -6,6 +6,13 @@ Computer Science undergraduate at Universiti Tunku Abdul Rahman (UTAR).
 
 📄 [Download Resume](./LeowWeiRu_Resume.pdf)
 
+## Interests
+
+- Software Development
+- Backend Engineering
+- Mobile Applications
+- Cloud Computing
+
 ## Featured Projects
 
 ### 🚍 MyBusLive
